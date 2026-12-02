@@ -1,0 +1,119 @@
+[
+  {
+    "area": "Dadaocheng",
+    "lat": 25.0561728,
+    "lon": 121.5102161,
+    "query": "Dihua Street Taipei Taiwan",
+    "result": "Dihua street, Minle Street, Yongle Village, Datong District, Twatutia, Taipei, 10346, Taiwan",
+    "osm_id": 7362354,
+    "city": "Taipei"
+  },
+  {
+    "area": "Bangka",
+    "lat": 25.0352844,
+    "lon": 121.4995813,
+    "query": "Longshan Temple Taipei Taiwan",
+    "result": "Longshan Temple, 153, Xiyuan Road Section 1, Qingshan Village, Wanhua District, Xiakan, Taipei, 108, Taiwan",
+    "osm_id": 3639530981,
+    "city": "Taipei"
+  },
+  {
+    "area": "Zhongshan–Chifeng",
+    "lat": 25.0552168,
+    "lon": 121.5196301,
+    "query": "Chifeng Street Taipei Taiwan",
+    "result": "Chifeng Street, Guangneng Village, Datong District, Tsiancheng, Taipei, 103017, Taiwan",
+    "osm_id": 51885098,
+    "city": "Taipei"
+  },
+  {
+    "area": "East District",
+    "lat": 25.04153,
+    "lon": 121.5524,
+    "query": "Zhongxiao Dunhua MRT Taipei Taiwan",
+    "result": "MRT Zhongxiao Dunhua Sta. (Exit 2), Zhongxiao East Road Section 4, Jian'an Village, Da'an District, Eastern District of Taipei, Taipei, 106230, Taiwan",
+    "osm_id": 9191173844,
+    "city": "Taipei"
+  },
+  {
+    "area": "Huashan–Guanghua",
+    "lat": 25.0446089,
+    "lon": 121.5291829,
+    "query": "Huashan 1914 Creative Park Taipei Taiwan",
+    "result": "Huashan 1914 Creative Park, 1, Section 1, Bade Road, KuanHua Market, Meihua Village, Zhongzheng District, Huashan, Taipei, 10058, Taiwan",
+    "osm_id": 5177809,
+    "city": "Taipei"
+  },
+  {
+    "area": "Taipei Main Station",
+    "lat": 25.0477214,
+    "lon": 121.5171151,
+    "query": "Taipei Main Station Taiwan",
+    "result": "Taipei main station, 3, Beiping West Road, Liming Village, Zhongzheng District, Station Front, Taipei, 10041, Taiwan",
+    "osm_id": 23641610,
+    "city": "Taipei"
+  },
+  {
+    "area": "Songshan–Xinyi",
+    "lat": 25.04503,
+    "lon": 121.55951,
+    "query": "Songshan Cultural and Creative Park Taipei Taiwan",
+    "result": "Songshan Cultural and Creative Park (Warehouses 1), Yanchang Road, Xinren Village, Xinyi District, Chezeng, Taipei, 110055, Taiwan",
+    "osm_id": 13607291754,
+    "city": "Taipei"
+  },
+  {
+    "area": "Yuanshan",
+    "lat": 25.0720297,
+    "lon": 121.5246613,
+    "query": "Taipei Fine Arts Museum Taipei Taiwan",
+    "result": "Taipei Fine Arts Museum, 181, Section 3, Zhongshan North Road, Yuanshan Village, Zhongshan District, Dalongdong, Taipei, 10461, Taiwan",
+    "osm_id": 11736180,
+    "city": "Taipei"
+  },
+  {
+    "area": "Shilin",
+    "lat": 25.1015744,
+    "lon": 121.5488623,
+    "query": "National Palace Museum Taipei Taiwan",
+    "result": "National Palace Museum, 221, Zhishan Road Section 2, Linxi Village, Shilin District, Shijiao, Taipei, 111, Taiwan",
+    "osm_id": 827791918,
+    "city": "Taipei"
+  },
+  {
+    "area": "Yingge",
+    "lat": 24.9492281,
+    "lon": 121.3520952,
+    "query": "Yingge Ceramics Museum New Taipei Taiwan",
+    "result": "Yingge Ceramics Museum, 200, Wenhua Road, Nanjing Village, Yingge District, Erqiao, New Taipei, 239, Taiwan",
+    "osm_id": 238680127,
+    "city": "New Taipei"
+  },
+  {
+    "area": "West Central",
+    "lat": 22.9972744,
+    "lon": 120.2027032,
+    "query": "Chihkan Tower Tainan Taiwan",
+    "result": "Chihkan Tower, 212, Chiqian Vilage, West Central District, 大港寮, Tainan, 700, Taiwan",
+    "osm_id": 158995081,
+    "city": "Tainan"
+  },
+  {
+    "area": "Anping",
+    "lat": 23.0040325,
+    "lon": 120.1597397,
+    "query": "Anping Tree House Tainan Taiwan",
+    "result": "Anping Tree House, 194, Anbei Road, Wangcheng Village, Anping District, 上鯤鯓, Tainan, 708, Taiwan",
+    "osm_id": 498039297,
+    "city": "Tainan"
+  },
+  {
+    "area": "Madou",
+    "lat": 23.1902117,
+    "lon": 120.2601945,
+    "query": "Madou Daitian Temple Tainan Taiwan",
+    "result": "Madou Daitian Temple, 60, 関帝庙, Nanshi Village, Madou District, Tainan, 721, Taiwan",
+    "osm_id": 137943461,
+    "city": "Tainan"
+  }
+]

@@ -1,2 +1,3 @@
-# taiwan-guide
-Experience-led Taipei and Tainan field guide, winter 2026–27
+# Taiwan Field Guide
+
+[Preview](https://romikser.github.io/taiwan-guide/preview/) - a personal, source-linked travel guide. Suggestions are not reservations; holiday access must be checked.
