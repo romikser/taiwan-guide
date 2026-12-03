@@ -109,11 +109,22 @@
   },
   {
     "area": "Madou",
-    "lat": 23.1902117,
-    "lon": 120.2601945,
-    "query": "Madou Daitian Temple Tainan Taiwan",
-    "result": "Madou Daitian Temple, 60, 関帝庙, Nanshi Village, Madou District, Tainan, 721, Taiwan",
-    "osm_id": 137943461,
-    "city": "Tainan"
+    "lat": 23.1861004,
+    "lon": 120.2687063,
+    "query": "總爺藝文中心 臺南",
+    "result": "總爺藝文中心, 5, 南勢里, 麻豆區, 臺南市, 721, 臺灣",
+    "osm_id": 136456017,
+    "city": "Tainan",
+    "anchor_note": "Zongye Arts and Cultural Centre, the selected Madou stop; not the held Daitian mechanical display."
+  },
+  {
+    "area": "Ximending",
+    "lat": 25.0421376,
+    "lon": 121.5062818,
+    "query": "西門紅樓 臺北",
+    "result": "西門紅樓, 西寧南路, 西門里, 萬華區, 臺北市, 10846, 臺灣",
+    "osm_id": 222080307,
+    "city": "Taipei",
+    "anchor_note": "Red House theatre is an area landmark, not a particular shop."
   }
 ]
