@@ -1,6 +1,11 @@
 {
-  "edition": "2026-12-04-taiwan-research-preview",
-  "place_count": 70,
+  "edition": "2026-12-05-taiwan-field-guide-preview",
+  "shared_guide_places": 80,
+  "address_search_only": 129,
+  "neighbourhood_count": 53,
+  "type_count": 16,
+  "photographed_places": 34,
+  "place_count": 209,
   "chapter_count": 10,
   "event_count": 22,
   "image_count": 38,
