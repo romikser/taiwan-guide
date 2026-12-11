@@ -1,14 +1,16 @@
 {
-  "edition": "2026-12-11-taiwan-field-guide-preview",
-  "shared_guide_places": 169,
-  "address_search_only": 40,
+  "edition": "2026-12-11-taiwan-field-guide-coverage-preview",
+  "shared_guide_places": 209,
+  "address_search_only": 0,
   "neighbourhood_count": 53,
   "type_count": 16,
-  "photographed_places": 42,
+  "photographed_places": 93,
+  "illustrated_without_photo": 116,
+  "imaged_places": 209,
   "place_count": 209,
   "chapter_count": 10,
   "event_count": 27,
-  "image_count": 46,
+  "image_count": 213,
   "scope": "Taipei, Yingge, Tainan",
   "status": "preview; no booking or holiday opening confirmed"
 }

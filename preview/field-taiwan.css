@@ -13,3 +13,5 @@ main section.intro{max-width:none}main section.intro>.dek,main section.intro>p,.
 .map-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px;margin:16px 0 32px}.leaflet-map{height:375px;isolation:isolate;border:1px solid var(--line);background:var(--soft)}
 .programme-context{border-left:3px solid var(--accent);padding:4px 12px;margin:12px 0;background:var(--soft)}.programme-context p{margin:8px 0;overflow-wrap:anywhere}.chapter .stop-text .programme-context p{margin:8px 0}.event .date{font-weight:bold}
 @media(max-width:700px){.place-links{columns:1}.chapter .sequence li{grid-template-columns:85px 1fr}.prototype-banner{padding-inline:20px}.card img{height:205px}}
+
+.card .location-illustration img{display:block;width:100%;height:auto;aspect-ratio:800/460;object-fit:contain;background:#f3eddf}
